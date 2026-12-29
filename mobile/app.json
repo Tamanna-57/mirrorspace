@@ -1,0 +1,142 @@
+{
+  "expo": {
+    "name": "Lowkei",
+    "slug": "mirrorspace",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "lowkei",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "backgroundColor": "#F6F6F3",
+    "ios": {
+      "bundleIdentifier": "app.mirrorspace",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "app.mirrorspace",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F6F3",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.health.READ_SLEEP",
+        "android.permission.health.READ_STEPS",
+        "android.permission.health.READ_RESTING_HEART_RATE",
+        "android.permission.health.READ_HEART_RATE_VARIABILITY",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-localization",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Lowkei uses Face ID to keep what you write private."
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true,
+          "enableFTS": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F6F6F3",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76,
+          "dark": {
+            "backgroundColor": "#0E0E0E"
+          }
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "recordAudioAndroid": false,
+          "microphonePermission": "Lowkei listens only while you tap speak in the Mirror, and turns your words into text on the phone. Nothing is recorded.",
+          "enableBackgroundPlayback": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#111111",
+          "defaultChannel": "reminders"
+        }
+      ],
+      "expo-sharing",
+      "expo-asset",
+      "react-native-health-connect",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Lowkei listens only while you tap speak in the Mirror, and turns your words into text on the phone. Nothing is recorded.",
+          "speechRecognitionPermission": "Lowkei turns what you say to the Mirror into words on this phone.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.tts",
+            "com.google.android.as"
+          ]
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Lowkei opens your photos only when you choose a picture for your profile. It stays on this phone.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "00269356-72a3-4dce-aa4a-27dfcb4c7367"
+      }
+    },
+    "owner": "333shubh",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/00269356-72a3-4dce-aa4a-27dfcb4c7367",
+      "fallbackToCacheTimeout": 5000
+    }
+  }
+}
